@@ -59,7 +59,8 @@ interface ProviderGroup {
 const PROVIDER_GROUPS: ProviderGroup[] = [
   {
     title: "Add Provider",
-    description: "LUCARIO supports both popular providers and self-hosted models.",
+    description:
+      "LUCARIO supports both popular providers and self-hosted models.",
     emphasis: true,
     providerNames: [
       LLMProviderName.OPENAI,

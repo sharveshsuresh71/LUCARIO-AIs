@@ -339,8 +339,8 @@ export function SlackChannelConfigFormFields({
           <div className="mt-4">
             <SubLabel>
               <>
-                Select the search-enabled agent LUCARIO Bot will use while answering
-                questions in Slack.
+                Select the search-enabled agent LUCARIO Bot will use while
+                answering questions in Slack.
                 {syncEnabledAgents.length > 0 && (
                   <>
                     <br />

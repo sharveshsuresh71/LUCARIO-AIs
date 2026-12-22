@@ -113,7 +113,9 @@ describe("useSourceSelection", () => {
 
     expect(appStorage.getString(STORAGE_KEY)).toBeTruthy();
     expect(
-      appStorage.getString("lucario.chat.source_preferences.https://other.test"),
+      appStorage.getString(
+        "lucario.chat.source_preferences.https://other.test",
+      ),
     ).toBeUndefined();
   });
 

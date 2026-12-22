@@ -138,8 +138,8 @@ export function DeactivateUserModal({
         <Text as="span" text05>
           {email}
         </Text>{" "}
-        will immediately lose access to LUCARIO. Their sessions and agents will be
-        preserved. Their license seat will be freed. You can reactivate this
+        will immediately lose access to LUCARIO. Their sessions and agents will
+        be preserved. Their license seat will be freed. You can reactivate this
         account later.
       </Text>
     </ConfirmationModalLayout>
@@ -245,8 +245,8 @@ export function DeleteUserModal({
         <Text as="span" text05>
           {email}
         </Text>{" "}
-        will be permanently removed from LUCARIO. All of their session history will
-        be deleted. Deletion cannot be undone.
+        will be permanently removed from LUCARIO. All of their session history
+        will be deleted. Deletion cannot be undone.
       </Text>
     </ConfirmationModalLayout>
   );

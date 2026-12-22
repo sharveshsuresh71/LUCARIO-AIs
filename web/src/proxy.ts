@@ -85,7 +85,9 @@ const CSP_HEADER = [
   // images.
   strictCspEnabled ? "img-src 'self' data: blob: https:;" : "",
   // cdn.lucario.app serves the Craft page's animated background video.
-  strictCspEnabled ? "media-src 'self' blob: data: https://cdn.lucario.app;" : "",
+  strictCspEnabled
+    ? "media-src 'self' blob: data: https://cdn.lucario.app;"
+    : "",
   // worker-src blob: covers pdf.js-style workers and the PostHog session
   // recorder; frame-src blob: covers in-app PDF preview.
   strictCspEnabled ? "worker-src 'self' blob:;" : "",

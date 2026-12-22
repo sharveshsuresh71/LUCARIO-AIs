@@ -38,21 +38,23 @@ function Main() {
   return (
     <div className="mb-8">
       <p className="mb-2 text-sm text-muted-foreground">
-        Setup Slack bots that connect to LUCARIO. Once setup, you will be able to
-        ask questions to LUCARIO directly from Slack. Additionally, you can:
+        Setup Slack bots that connect to LUCARIO. Once setup, you will be able
+        to ask questions to LUCARIO directly from Slack. Additionally, you can:
       </p>
 
       <div className="mb-2">
         <ul className="list-disc mt-2 ml-4 text-sm text-muted-foreground">
           <li>
-            Setup LUCARIO Bot to automatically answer questions in certain channels.
+            Setup LUCARIO Bot to automatically answer questions in certain
+            channels.
           </li>
           <li>
-            Choose which document sets LUCARIO Bot should answer from, depending on
-            the channel the question is being asked.
+            Choose which document sets LUCARIO Bot should answer from, depending
+            on the channel the question is being asked.
           </li>
           <li>
-            Directly message LUCARIO Bot to search just as you would in the web UI.
+            Directly message LUCARIO Bot to search just as you would in the web
+            UI.
           </li>
         </ul>
       </div>

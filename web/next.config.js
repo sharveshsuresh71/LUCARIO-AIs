@@ -102,6 +102,12 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        // LUCARIO front page is the static glyph site; the chat UI lives at /app.
+        source: "/",
+        destination: "/glyph/index.html",
+        permanent: false,
+      },
+      {
         source: "/chat",
         destination: "/app",
         permanent: true,

@@ -1,10 +1,9 @@
-import "react-native-gesture-handler"; // must be first import
+import { GestureHandlerRootView } from "react-native-gesture-handler"; // must be first import (loads gesture handler before other modules)
 import "../global.css";
 
 import { useEffect } from "react";
 import { useColorScheme } from "react-native";
 import { Stack } from "expo-router";
-import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { KeyboardProvider } from "react-native-keyboard-controller";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { PersistQueryClientProvider } from "@tanstack/react-query-persist-client";

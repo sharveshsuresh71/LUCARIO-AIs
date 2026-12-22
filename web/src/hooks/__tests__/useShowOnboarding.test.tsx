@@ -263,7 +263,9 @@ describe("useShowOnboarding", () => {
         result1.current.finishOnboarding();
       });
       expect(result1.current.onboardingDismissed).toBe(true);
-      expect(localStorage.getItem("lucario:onboardingCompleted:1")).toBe("true");
+      expect(localStorage.getItem("lucario:onboardingCompleted:1")).toBe(
+        "true"
+      );
 
       // user-2 should still see onboarding
       const { result: result2 } = renderUseShowOnboarding({

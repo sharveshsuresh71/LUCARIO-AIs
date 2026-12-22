@@ -111,7 +111,8 @@ describe("UrlBar", () => {
   test("resets copy feedback when the displayed URL changes", async () => {
     const user = setupUser();
     const firstPreviewUrl = "https://craft-preview.lucario.app/sessions/first";
-    const secondPreviewUrl = "https://craft-preview.lucario.app/sessions/second";
+    const secondPreviewUrl =
+      "https://craft-preview.lucario.app/sessions/second";
     const { rerender } = render(
       <UrlBar displayUrl={firstPreviewUrl} previewUrl={firstPreviewUrl} />
     );

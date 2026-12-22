@@ -183,7 +183,8 @@ export const connectorConfigs: Record<
     values: [
       {
         type: "text",
-        query: "Enter the website URL to scrape e.g. https://docs.lucario.app/:",
+        query:
+          "Enter the website URL to scrape e.g. https://docs.lucario.app/:",
         label: "Base URL",
         name: "base_url",
         optional: false,

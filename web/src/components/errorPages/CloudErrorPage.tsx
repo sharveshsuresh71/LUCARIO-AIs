@@ -9,8 +9,8 @@ export default function CloudError() {
       </Text>
 
       <Text as="p" text03>
-        LUCARIO is currently in a maintenance window. Please check back in a couple
-        of minutes.
+        LUCARIO is currently in a maintenance window. Please check back in a
+        couple of minutes.
       </Text>
 
       <Text as="p" text03>
