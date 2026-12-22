@@ -138,7 +138,7 @@ dev = [
     "celery-types==0.26.0",
     "faker==40.1.2",
     "hatchling==1.28.0",
-    "ipykernel==6.29.5",
+    "ipykernel==7.4.0",
     "manygo==0.2.0",
     "matplotlib==3.10.8",
     "ty==0.0.63",
